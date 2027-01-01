@@ -1,0 +1,11 @@
+DISTANCE-ONLINE - PC (Distance da Steam, versao 7067)
+
+1. Feche o Distance.
+2. Abra LIGAR-PAINEL-IP.cmd. Ele acha o jogo na Steam sozinho.
+3. No jogo: Multiplayer > Online > Browse. No painel de IP, embaixo a direita:
+   IP: o que quem hospeda te passar (pela VPN, o IP da VPN)
+   Porta: 45671
+   Senha: vazia, a nao ser que te passem uma
+
+Para desfazer: VOLTAR-AO-ORIGINAL.cmd
+Se a Steam atualizar ou verificar o jogo, o painel some: rode de novo.

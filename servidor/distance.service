@@ -1,0 +1,15 @@
+[Unit]
+Description=Distance - servidor online (UDP 45671)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=@DESTINO@/atual
+Environment="LD_PRELOAD=@DESTINO@/so-local.so"
+ExecStart="@DESTINO@/atual/DistanceServer.x86_64" -batchmode -nographics -serverdir "@DESTINO@/dados" -logFile "@DESTINO@/dados/servidor.log"
+Restart=always
+RestartSec=10
+UMask=0077
+
+[Install]
+WantedBy=default.target

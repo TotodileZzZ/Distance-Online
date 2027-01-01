@@ -1,0 +1,9 @@
+{
+  "ServerName": "Distance-Online",
+  "MaxPlayers": 12,
+  "Port": 45671,
+  "UseNat": false,
+  "ReportToMasterServer": false,
+  "LoadWorkshopLevels": false,
+  "WelcomeMessage": "Bem-vindo, $player!"
+}
